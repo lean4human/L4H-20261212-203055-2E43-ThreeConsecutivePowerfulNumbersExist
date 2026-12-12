@@ -9,5 +9,33 @@
   "harness_revision": "cf9d775bf15aa5f62dc9b0f89fcf0de95401c122",
   "repository": "lean4human/L4H-20261212-203055-2E43-ThreeConsecutivePowerfulNumbersExist",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Is there a positive integer $n$ such that $n$, $n+1$, and $n+2$ are all powerful?",
+          "title": "Erdős–Mollin–Walsh conjecture on three consecutive powerful numbers",
+          "value": "The exact existence proposition lets Lean verify a single example or a proof of nonexistence over all positive integers. It asks whether the infinitely many known pairs of consecutive powerful integers can ever extend to a third consecutive term."
+        },
+        "zh": {
+          "statement": "是否存在正整数 $n$，使得 $n$、$n+1$ 和 $n+2$ 都是强幂数？",
+          "title": "埃尔德什–莫林–沃尔什关于三个连续强幂数的猜想",
+          "value": "固定这个存在命题后，Lean 可以核验一组具体实例，也可以核验对所有正整数的不存在性证明。已知有无穷多组相邻强幂数，本题追问是否有一组能再接一个连续项。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Erdős Problems, no. 364, main question. Erdős and Graham, 1980, page 68, the three-equation nonexistence conjecture after Mahler’s answer about pairs.",
+        "path": "README.md",
+        "prior_credit": "Erdős is credited for the nonexistence conjecture, stated explicitly in the monograph with Graham. Golomb discussed the existence problem earlier, as recorded by Mollin and Walsh, who revisited it. Chan and She excluded two restricted families. Mian and Siddique verified finite bounds in Lean, and Ma excluded a further family of perfect-power-centered triples.",
+        "revision": "797cb0c9ae7a8ada4b7480ed816299bef33c9de1",
+        "sha256": "0bda389e4c6947d11fbcb57f85cbdd9588b9395c5ec27ab39665334c2295070a"
+      },
+      "state": "preparing",
+      "target_digest": "eeecf45e4dac8e879d4d12267aa564fc14a74906dcbfd48a80a274ec451be86e"
+    }
+  }
 }
