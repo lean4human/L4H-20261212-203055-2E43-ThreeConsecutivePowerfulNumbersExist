@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Zero is outside the source domain. The fixed upstream statement permits zero syntactically, but the triple starting at zero fails because two is divisible by two and its square does not divide two.",
+      "clause": "positive-start",
+      "conclusion": "The same witness is used for all three terms.",
+      "definitions": "A positive integer corresponds to a natural number strictly greater than zero.",
+      "dependencies": "The domain and strict order are those of natural numbers.",
+      "hypotheses": "The inequality restricts the first term. Both successors are positive by addition.",
+      "nonvacuity": "Positive starts exist. At the first allowed start, one passes the divisibility rule and two fails it.",
+      "quantifiers": "The source asks for one starting integer. Lean binds one natural number existentially.",
+      "scope_and_credit": "This is the positive domain of Bloom’s main question. The Erdős–Graham nonexistence claim has the opposite polarity.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A triple can survive the condition at the prime two only when its middle term is a multiple of four. A four-term block always contains a number congruent to two modulo four.",
+      "clause": "three-consecutive-terms",
+      "conclusion": "All three conjuncts are required. The English and Chinese statements present the same offsets.",
+      "definitions": "The first and second successors give three consecutive natural numbers in increasing order.",
+      "dependencies": "Only natural-number addition and the local powerful predicate are used in the three conjuncts.",
+      "hypotheses": "No upper bound or perfect-power condition is imposed on the witness.",
+      "nonvacuity": "Eight and nine make a qualifying pair, but adjoining ten fails the third conjunct.",
+      "quantifiers": "The three terms share one start and must satisfy the predicate simultaneously.",
+      "scope_and_credit": "Mahler’s pair theorem and the four-term obstruction give context. The Chan, She, Ma, and Son results exclude restricted families. Mian and Siddique give finite bounds.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "One satisfies the rule without prime divisors. Two fails at its own prime, and four passes because it contains the full square.",
+      "clause": "prime-square-divisibility",
+      "conclusion": "The square of the same prime divides the same term. Both frozen languages preserve the direction of implication.",
+      "definitions": "A prime divisor must occur with exponent at least two. For a positive term this agrees with the upstream condition on membership in its prime-factor set.",
+      "dependencies": "The check uses Nat.Prime, natural-number divisibility, and squaring from Mathlib. In the upstream comparison, prime-factor membership for a nonzero term is equivalent to primality and divisibility.",
+      "hypotheses": "Primality and divisibility by the prime are both antecedents. The main proposition applies the predicate only to positive terms.",
+      "nonvacuity": "For seventy-two the prime divisors are two and three, and both squares divide it. For twelve the square of the prime divisor three does not divide it.",
+      "quantifiers": "The rule applies to every natural number that is both prime and a divisor of the term.",
+      "scope_and_credit": "This is the powerful or squareful definition used by Mollin and Walsh on page 801. The exponent threshold is two.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "8b4b41173460c0c6a8dc2bf1180f05e0183886c1dcdbd26d6bb83ae74a60cc1e",
+  "repository": "lean4human/L4H-20261212-203055-2E43-ThreeConsecutivePowerfulNumbersExist",
+  "reviewer_operation": "site-review-aW07EOhypwChKlG5XZAx1Xl5fYqSuhUCb1rBlnJEBRw",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The main question in Erdős Problems 364 supplies the existential and all three offsets. Page 68 of the 1980 Erdős–Graham monograph defines its prime-power product and says the system for the three terms almost certainly has no solution. Page 801 of Mollin and Walsh defines powerful numbers with the same prime-square condition. The first paragraph of their section 2 on page 804 credits Golomb’s earlier discussion and records that the three-term problem remained open. The frozen English and Chinese text express the same positive domain, offsets, and divisibility rule. The fixed upstream declaration states the historical negation and contains a proof placeholder. Chan and She exclude respectively prime-cube times square and prime-square times cube outer terms around cube centers. Ma restricts both the middle exponent and the outer factors. Son’s version of record imposes a prescribed form and a condition on the cubic squarefree part of one term. Mian and Siddique report kernel-certified searches with inclusive bounds on the largest term. The abc implication gives conditional finiteness. The reviewed sources supply no unrestricted proof of nonexistence or example of a qualifying triple. The matching management revision records the historical conjecture and an open-status source, and keeps the restricted results as background references.",
+  "source_digest": "329c3dcc6d1b6034da4ac05afb3fd118ac7c1685be8b298449ca3117ba3234a2",
+  "target_id": "proposition"
+}
