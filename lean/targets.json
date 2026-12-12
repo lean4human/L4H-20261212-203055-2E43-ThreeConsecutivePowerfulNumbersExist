@@ -24,6 +24,30 @@
           "value": "固定这个存在命题后，Lean 可以核验一组具体实例，也可以核验对所有正整数的不存在性证明。已知有无穷多组相邻强幂数，本题追问是否有一组能再接一个连续项。"
         }
       },
+      "review": {
+        "boundary_cases": "The value one is powerful by the empty set of prime divisors, but its successor two fails. Zero is excluded explicitly.",
+        "correspondence": {
+          "conclusion": "One positive starting integer must make all three terms powerful.",
+          "correspondence": "The Lean existential binds the first term and the conjunction applies the same local predicate to each successor in order. Nonexistence is the negation of this existential.",
+          "definitions": "Each prime divisor must divide the same term to at least its second power. On positive integers this is equivalent to retaining every prime-power factor in the monograph’s B₂ product.",
+          "hypotheses": "The first term is positive. The other two terms are its first and second successors, so they are positive as well.",
+          "reviewer": "site-review-aW07EOhypwChKlG5XZAx1Xl5fYqSuhUCb1rBlnJEBRw",
+          "scope": "The target covers the entire unbounded main question. The pair theorem, gap conjecture, and four-term result concern separate claims.",
+          "source_statement": "Bloom’s Erdős Problems number 364 asks whether three consecutive positive integers can all be powerful. Erdős and Graham give the corresponding conjecture of nonexistence on page 68."
+        },
+        "dependencies": "The target uses Mathlib for natural-number primes and arithmetic. It defines the powerful predicate locally. The fixed Formal Conjectures declaration is a source comparison.",
+        "domains": "Lean uses natural numbers for the first term and for candidate primes. The bound from below gives the source’s positive-integer domain.",
+        "evidence": {
+          "audit_sha256": "6deb5daf0c1fda82bd0b231d52182b810526d761fd294e13def58a3cad5dd8d7",
+          "owner_pull_request": 1,
+          "proposal_sha256": "8b4b41173460c0c6a8dc2bf1180f05e0183886c1dcdbd26d6bb83ae74a60cc1e"
+        },
+        "nonvacuity": "The pair eight and nine satisfies the predicate term by term. The following term, ten, fails because its prime divisor two occurs only once.",
+        "preparer": "site-publication-0b2d463f80c969b8d65d9858c1643d5aad54f269",
+        "reviewer": "site-review-aW07EOhypwChKlG5XZAx1Xl5fYqSuhUCb1rBlnJEBRw",
+        "source_sha256": "329c3dcc6d1b6034da4ac05afb3fd118ac7c1685be8b298449ca3117ba3234a2",
+        "target_digest": "eeecf45e4dac8e879d4d12267aa564fc14a74906dcbfd48a80a274ec451be86e"
+      },
       "source": {
         "authors": [
           "Paul Erdős"
@@ -34,7 +58,7 @@
         "revision": "0b2d463f80c969b8d65d9858c1643d5aad54f269",
         "sha256": "329c3dcc6d1b6034da4ac05afb3fd118ac7c1685be8b298449ca3117ba3234a2"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "eeecf45e4dac8e879d4d12267aa564fc14a74906dcbfd48a80a274ec451be86e"
     }
   }
