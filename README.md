@@ -1,3 +1,19 @@
+# Erdős–Mollin–Walsh conjecture on three consecutive powerful numbers
+
+## Original statement
+
+Is there a positive integer $n$ such that $n$, $n+1$, and $n+2$ are all powerful?
+
+## Source or original work
+
+Erdős Problems, no. 364. Erdős and Graham give the corresponding nonexistence conjecture on page 68 of their 1980 monograph.
+
+## Definitions and assumptions
+
+A positive integer $m$ is powerful (also called squareful) if for every prime $p$, $p\mid m$ implies $p^2\mid m$.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
