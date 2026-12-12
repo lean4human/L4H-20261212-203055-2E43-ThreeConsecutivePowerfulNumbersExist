@@ -31,8 +31,8 @@
         "locator": "Erdős Problems, no. 364, main question. Erdős and Graham, 1980, page 68, the three-equation nonexistence conjecture after Mahler’s answer about pairs.",
         "path": "README.md",
         "prior_credit": "Erdős is credited for the nonexistence conjecture, stated explicitly in the monograph with Graham. Golomb discussed the existence problem earlier, as recorded by Mollin and Walsh, who revisited it. Chan and She excluded two restricted families. Mian and Siddique verified finite bounds in Lean, and Ma excluded a further family of perfect-power-centered triples.",
-        "revision": "797cb0c9ae7a8ada4b7480ed816299bef33c9de1",
-        "sha256": "0bda389e4c6947d11fbcb57f85cbdd9588b9395c5ec27ab39665334c2295070a"
+        "revision": "0b2d463f80c969b8d65d9858c1643d5aad54f269",
+        "sha256": "329c3dcc6d1b6034da4ac05afb3fd118ac7c1685be8b298449ca3117ba3234a2"
       },
       "state": "preparing",
       "target_digest": "eeecf45e4dac8e879d4d12267aa564fc14a74906dcbfd48a80a274ec451be86e"
